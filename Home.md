@@ -1,0 +1,12 @@
+**<h3>Objetivo do Projeto:</h3>**
+* <p>Desenvolver um sistema de contratação de serviços de reparo (Pedreiro, encanador, chaveiro, pintor, gesseiro).</p>
+**<h3>Principais Funcionalidades:</h3>**
+* <p>Procurar o serviço.</p>
+* <p>Selecionar o serviço.</p>
+* <p>Negociar o serviço.</p>
+* <p>Contratar o serviço.</p>
+* <p>Monitorar a execução do serviço.</p>
+* <p>Pagar o serviço.</p>
+* <p>Avalia o serviço.</p>
+**<h3>Diagrama de Casos de Uso:</h3>**
+
