@@ -9,6 +9,8 @@
 * <p>Pagar o serviço.</p>
 * <p>Avalia o serviço.</p>
 **<h3>Diagrama de Casos de Uso:</h3>**
-<img src="Diagrama de classes E-Service.jpg">
+
+**<h3>Diagrama de Classes de Domínio:</h3>**
+<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Diagrama%20de%20classes%20E-Service.jpg?raw=true">
 
 
