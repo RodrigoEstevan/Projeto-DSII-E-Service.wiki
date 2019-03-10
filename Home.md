@@ -9,4 +9,6 @@
 * <p>Pagar o serviço.</p>
 * <p>Avalia o serviço.</p>
 **<h3>Diagrama de Casos de Uso:</h3>**
+<img src="Diagrama de classes E-Service.jpg">
+
 
