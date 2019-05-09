@@ -31,3 +31,53 @@ https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Atividade%2
     <td>Linha</td>
   </tr>
 </table>
+
+
+<table style="width:100%">
+  <tr>
+    <th colspan="2">Afiliação de Cliente (Criação de Conta para Cliente)</th>
+  </tr>
+  <tr>
+    <td>Indentificador</td>
+    <td>UC001</td>
+  </tr>
+  <tr>
+    <td>Nome</td>
+    <td>Afiliação do Cliente</td>
+  </tr>
+  <tr>
+    <td>Atores</td>
+    <td>Cliente(Principal)</td>
+  </tr>
+  <tr>
+    <td>Sumário</td>
+    <td>Permitir o cliente solicitar a afiliação a plataforma da E-Services.</td>
+  </tr>
+  <tr>
+    <td>Complexidade</td>
+    <td>Alta.</td>
+  </tr>
+  <tr>
+    <td>Regras de Negócio </td>
+    <td>--</td>
+  </tr>
+  <tr>
+    <td>Pré-condições</td>
+    <td>Formulário de Afiliação de cliente exibido</td>
+  </tr>
+  <tr>
+    <td>Pós-condição</td>
+    <td>Informação do Candidato a cliente Armazenada.</td>
+  </tr>
+  <tr>
+    <td>Pontos de Inclusão</td>
+    <td>Não há</td>
+  </tr>
+  <tr>
+    <td>Pontos de Extensão</td>
+    <td>Não há</td>
+  </tr>
+</table>
+
+<h3>Fluxo Principal</h3>
+
