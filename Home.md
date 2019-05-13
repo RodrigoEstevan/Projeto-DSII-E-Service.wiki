@@ -14,5 +14,8 @@
 **<h3>Diagrama de Classes de Domínio:</h3>**
 <img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Modelo%20de%20dominio%20-%20Corre%C3%A7%C3%A3o.jpg">
 
+**<h3>Diagrama de Sequência:</h3>**
+<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Diagrama%20de%20sequencia%20para%20o%20e-commerce.jpg">
+
 **<h3>Especificação do caso de uso:</h3>**
 https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Especifica%C3%A7%C3%A3o%20do%20Caso%20de%20Uso.docx
