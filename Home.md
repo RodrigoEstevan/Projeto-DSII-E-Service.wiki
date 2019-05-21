@@ -12,7 +12,7 @@
 <img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/DSII%20-%20VERS%C3%83O%20FINAL/Caso%20de%20Uso.jpg">
 
 **<h3>Diagrama de Classes de Domínio:</h3>**
-<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Modelo%20de%20dominio%20-%20Corre%C3%A7%C3%A3o.jpg">
+<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/DSII%20-%20VERS%C3%83O%20FINAL/Diagrama%20de%20classe%20de%20dominio.jpg">
 
 **<h3>Diagrama de Sequência:</h3>**
 <img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Diagrama%20de%20sequencia%20para%20o%20e-commerce.jpg">
