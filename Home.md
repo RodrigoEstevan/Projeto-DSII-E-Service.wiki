@@ -9,7 +9,7 @@
 * <p>Pagar o serviço.</p>
 * <p>Avalia o serviço.</p>
 **<h3>Diagrama de Casos de Uso:</h3>**
-<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Caso%20de%20uso%20corrigido.jpg">
+<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/DSII%20-%20VERS%C3%83O%20FINAL/Caso%20de%20Uso.jpg">
 
 **<h3>Diagrama de Classes de Domínio:</h3>**
 <img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Modelo%20de%20dominio%20-%20Corre%C3%A7%C3%A3o.jpg">
