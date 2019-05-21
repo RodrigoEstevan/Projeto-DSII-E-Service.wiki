@@ -15,7 +15,7 @@
 <img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/DSII%20-%20VERS%C3%83O%20FINAL/Diagrama%20de%20classe%20de%20dominio.jpg">
 
 **<h3>Diagrama de Sequência:</h3>**
-<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Diagrama%20de%20sequencia%20para%20o%20e-commerce.jpg">
+<img src="https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/DSII%20-%20VERS%C3%83O%20FINAL/Diagrama%20de%20sequ%C3%AAncia.jpg">
 
 **<h3>Especificação do caso de uso:</h3>**
 https://github.com/RodrigoEstevan/Projeto-DSII-E-Service/blob/master/Especifica%C3%A7%C3%A3o%20do%20Caso%20de%20Uso.docx
